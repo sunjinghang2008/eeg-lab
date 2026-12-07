@@ -25,6 +25,7 @@ def main() -> None:
     ap.add_argument("--subjects", default="1")
     ap.add_argument("--n-components", type=int, default=4)
     ap.add_argument("--out", default="runs/baseline_csp.json")
+    ap.add_argument("--ea", action="store_true", help="欧氏对齐")
     args = ap.parse_args()
 
     from mne.decoding import CSP
@@ -35,6 +36,9 @@ def main() -> None:
     accs = {}
     for s in subjects:
         X, y, sess = load_subject(data_dir, s)
+        if args.ea:
+            from align import align_sessions
+            X = align_sessions(X, sess)
         train_sess, test_sess = split_sessions(sess)
         tr, te = sess == train_sess, sess == test_sess
 

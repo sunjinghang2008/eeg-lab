@@ -140,6 +140,8 @@ def main() -> None:
     ap.add_argument("--subjects", default="1")
     ap.add_argument("--out", default=None)
     ap.add_argument("--device", default=None)
+    ap.add_argument("--ea", action="store_true",
+                    help="欧氏对齐（每个会话单独白化，无标签，可用测试集）")
     args = ap.parse_args()
 
     cfg = json.loads(Path(args.config).read_text(encoding="utf-8"))
@@ -158,6 +160,9 @@ def main() -> None:
     print(f"device={device}  model={cfg['model']['name']}  epochs={tcfg['epochs']}")
     for s in subjects:
         X, y, sess = load_subject(data_dir, s)
+        if args.ea:
+            from align import align_sessions
+            X = align_sessions(X, sess)
         r = run_subject(X, y, sess, tcfg, device, seed=tcfg["seed"])
         results[s] = r
         print(f"  被试 {s}: test acc {r['acc']:.3f} "
