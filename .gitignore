@@ -1,0 +1,11 @@
+# 数据集：可由 prepare_data.py 重新下载
+data/
+*.npz
+
+# 运行产物
+runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/

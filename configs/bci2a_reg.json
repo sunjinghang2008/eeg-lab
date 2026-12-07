@@ -1,0 +1,21 @@
+{
+  "data_dir": "data/bci2a",
+  "out_dir": "runs",
+  "model": {
+    "name": "eegnet",
+    "F1": 8,
+    "D": 2,
+    "F2": 16,
+    "kern_length": 64,
+    "dropout": 0.5
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 32,
+    "lr": 0.0005,
+    "weight_decay": 0.05,
+    "seed": 0,
+    "device": "cuda",
+    "patience": 25
+  }
+}
