@@ -1,7 +1,8 @@
-"""四组结果并排：CSP / CSP+EA / EEGNet / EEGNet+EA。
+"""把多个结果并排：CSP / CSP+EA / EEGNet / EEGNet+EA / EEGNet+EA+3seed。
 
     python summary.py runs/baseline_csp.json runs/baseline_csp_ea.json \
-        runs/eegnet_1207_1035/results.json runs/eegnet_1207_1313/results.json
+        runs/eegnet_1207_1035/results.json runs/eegnet_1207_1313/results.json \
+        runs/eegnet_ea_3seed_1208_1242/results.json
 """
 
 from __future__ import annotations
@@ -16,12 +17,11 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 
-# 让中文标题正常显示（Windows 自带雅黑）
 plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei", "DejaVu Sans"]
 plt.rcParams["axes.unicode_minus"] = False
 
-LABELS = ["CSP", "CSP+EA", "EEGNet", "EEGNet+EA"]
-COLORS = ["#9ecae1", "#2171b5", "#fdae6b", "#d94801"]
+LABELS = ["CSP", "CSP+EA", "EEGNet", "EEGNet+EA", "EEGNet+EA\n3seed"]
+COLORS = ["#9ecae1", "#2171b5", "#fdae6b", "#d94801", "#54278f"]
 
 
 def load(path: str) -> dict:
@@ -30,34 +30,32 @@ def load(path: str) -> dict:
 
 
 def main() -> None:
-    runs = [load(p) for p in sys.argv[1:5]]
+    paths = sys.argv[1:]
+    runs = [load(p) for p in paths]
     subs = sorted(runs[0], key=int)
+    labels = LABELS[: len(runs)]
 
-    print(f"{'subj':>5}" + "".join(f"{k:>11}" for k in LABELS))
+    print(f"{'subj':>5}" + "".join(f"{k.replace(chr(10), ' '):>14}" for k in labels))
     for s in subs:
-        print(f"{s:>5}" + "".join(f"{r[s]:>11.3f}" for r in runs))
+        print(f"{s:>5}" + "".join(f"{r[s]:>14.3f}" for r in runs))
     means = [np.mean([r[s] for s in subs]) for r in runs]
-    stds = [np.std([r[s] for s in subs]) for r in runs]
-    print(f"{'mean':>5}" + "".join(f"{m:>11.3f}" for m in means))
-    print(f"{'std':>5}" + "".join(f"{v:>11.3f}" for v in stds))
-    print(f"\nEA 增益：CSP {means[1] - means[0]:+.3f}   EEGNet {means[3] - means[2]:+.3f}")
+    print(f"{'mean':>5}" + "".join(f"{m:>14.3f}" for m in means))
 
     x = np.arange(len(subs))
-    w = 0.2
-    fig, ax = plt.subplots(figsize=(11, 5))
-    for i, (r, lab, c) in enumerate(zip(runs, LABELS, COLORS)):
-        ax.bar(x + (i - 1.5) * w, [r[s] for s in subs], w, label=lab, color=c)
+    w = 0.8 / len(runs)
+    fig, ax = plt.subplots(figsize=(12, 5.2))
+    for i, (r, lab, c) in enumerate(zip(runs, labels, COLORS)):
+        ax.bar(x + (i - (len(runs) - 1) / 2) * w, [r[s] for s in subs], w, label=lab, color=c)
     ax.axhline(0.25, ls="--", color="gray", lw=1)
-    ax.text(-0.4, 0.26, "chance", fontsize=8, color="gray")
+    ax.text(-0.45, 0.26, "chance", fontsize=8, color="gray")
     ax.set_xticks(x, [f"S{s}" for s in subs])
     ax.set_ylabel("test accuracy")
     ax.set_ylim(0, 1)
-    ax.set_title("BCI IV 2a 被试内解码：欧氏对齐的效果"
-                 f"（均值 {means[0]:.3f} / {means[1]:.3f} / {means[2]:.3f} / {means[3]:.3f}）")
-    ax.legend(ncol=4, fontsize=9)
+    ax.set_title("BCI IV 2a 被试内解码：" + " / ".join(f"{m:.3f}" for m in means))
+    ax.legend(ncol=5, fontsize=8, loc="upper center", bbox_to_anchor=(0.5, -0.08))
     ax.grid(alpha=0.25, axis="y")
     fig.tight_layout()
-    out = Path("runs/ea_summary.png")
+    out = Path("runs/summary.png")
     fig.savefig(out, dpi=130)
     print(f"-> {out}")
 

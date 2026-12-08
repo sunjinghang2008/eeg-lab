@@ -70,11 +70,15 @@ def main() -> None:
     fig.savefig(out, dpi=120)
     print(f"-> {out}")
 
-    print(f"\n{'subj':>5}{'acc':>8}{'val':>8}{'best_ep':>9}")
+    print(f"\n{'subj':>5}{'acc':>8}{'val':>8}{'seed_mean':>11}{'seed_std':>10}")
     for s in subjects:
         r = data["subjects"][s]
-        print(f"{s:>5}{r['acc']:>8.3f}{r['val_acc']:>8.3f}{r['best_epoch']:>9}")
-    print(f"{'mean':>5}{np.mean(accs):>8.3f}{'':>8}{'':>9}   (chance 0.250)")
+        be = r.get("best_epoch", 0)
+        be = sum(be) / len(be) if isinstance(be, list) else be
+        sm = r.get("seed_mean", r["acc"])
+        ss = r.get("seed_std", 0.0)
+        print(f"{s:>5}{r['acc']:>8.3f}{r['val_acc']:>8.3f}{sm:>11.3f}{ss:>10.3f}")
+    print(f"{'mean':>5}{np.mean(accs):>8.3f}{'':>18}{'':>10}   (chance 0.250)")
 
 
 if __name__ == "__main__":
