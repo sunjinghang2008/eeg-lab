@@ -26,6 +26,7 @@ from sklearn.metrics import confusion_matrix
 from torch.utils.data import DataLoader, Dataset
 
 from models import build
+from data_utils import load_subject, split_sessions, standardize
 
 
 class ArrayDataset(Dataset):
@@ -39,25 +40,6 @@ class ArrayDataset(Dataset):
 
     def __getitem__(self, i):
         return self.X[i], self.y[i]
-
-
-def load_subject(data_dir: Path, s: int):
-    d = np.load(data_dir / f"subj-{s}.npz", allow_pickle=True)
-    return d["X"], d["y"], d["session"].astype(str)
-
-
-def split_sessions(sessions: np.ndarray):
-    uniq = sorted(set(sessions))
-    if len(uniq) < 2:
-        raise SystemExit(f"需要两个 session，实际只有 {uniq}")
-    return uniq[0], uniq[1]
-
-
-def standardize(train_X, *others):
-    """用训练集的每通道均值/标准差做 z-score，测试集只用训练集的统计量。"""
-    mean = train_X.mean(axis=(0, 2), keepdims=True)
-    std = train_X.std(axis=(0, 2), keepdims=True) + 1e-6
-    return [(x - mean) / std for x in (train_X, *others)]
 
 
 @torch.no_grad()
@@ -186,8 +168,9 @@ def main() -> None:
     subjects = list(range(1, 10)) if args.subjects == "all" else [int(s) for s in args.subjects.split(",")]
 
     tag = f"{cfg['model']['name']}{'_ea' if args.ea else ''}_{len(seeds)}seed"
-    out = Path(args.out or Path(cfg["out_dir"]) / f"{tag}_{time.strftime('%m%d_%H%M')}")
-    out.mkdir(parents=True, exist_ok=True)
+    out = Path(args.out or Path(cfg["out_dir"]) / f"{tag}_{time.time_ns()}")
+    out.mkdir(parents=True, exist_ok=False)
+    meta = json.loads((data_dir / "meta.json").read_text(encoding="utf-8-sig"))
 
     results = {}
     print(f"device={device}  model={cfg['model']['name']}  ea={args.ea}  seeds={seeds}")
@@ -208,7 +191,7 @@ def main() -> None:
     print(f"最好 {accs.max():.3f}  最差 {accs.min():.3f}  （随机猜测 0.250）")
 
     (out / "results.json").write_text(
-        json.dumps({"config": cfg, "ea": args.ea, "seeds": seeds,
+        json.dumps({"config": cfg, "classes": meta["classes"], "ea": args.ea, "seeds": seeds,
                     "subjects": {str(k): v for k, v in results.items()},
                     "mean_acc": float(accs.mean()), "std_acc": float(accs.std()),
                     "mean_single_seed": float(single.mean())},

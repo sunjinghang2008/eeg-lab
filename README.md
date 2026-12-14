@@ -1,5 +1,7 @@
 # eeg-lab
 
+新增：[跨被试校准实验与 EEG × GPT 选择写作](docs/CALIBRATION_AND_WRITING.md)。支持固定目标测试会话、嵌套校准预算、逐 trial 概率导出与离线交互演示。
+
 在 8 GB 显存的笔记本上做 **EEG 运动想象解码**的最小工作台。
 
 用公开数据集 BCI Competition IV 2a 走完一条完整链路：下载 → 预处理 → 传统方法基线 → 深度模型 → 评估。
