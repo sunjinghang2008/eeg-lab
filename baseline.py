@@ -16,7 +16,7 @@ import numpy as np
 from sklearn.discriminant_analysis import LinearDiscriminantAnalysis
 from sklearn.pipeline import make_pipeline
 
-from train import load_subject, normalize, split_sessions
+from data_utils import load_subject, standardize, split_sessions
 
 
 def main() -> None:
@@ -42,7 +42,7 @@ def main() -> None:
         train_sess, test_sess = split_sessions(sess)
         tr, te = sess == train_sess, sess == test_sess
 
-        Xtr, Xte = normalize(X[tr], X[te])
+        Xtr, Xte = standardize(X[tr], X[te])
         clf = make_pipeline(
             CSP(n_components=args.n_components, reg=None, log=True, norm_trace=False),
             LinearDiscriminantAnalysis(),

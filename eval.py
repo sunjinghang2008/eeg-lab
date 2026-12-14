@@ -25,7 +25,9 @@ def main() -> None:
     data = json.loads((run / "results.json").read_text(encoding="utf-8"))
     subjects = sorted(data["subjects"], key=int)
     accs = [data["subjects"][s]["acc"] for s in subjects]
-    classes = ["left hand", "right hand", "feet", "tongue"]
+    classes = data.get("classes")
+    if not classes:
+        raise SystemExit("Missing classes: rerun training with dataset class metadata.")
 
     fig, axes = plt.subplots(1, 3, figsize=(16, 4.6))
 

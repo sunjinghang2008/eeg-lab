@@ -1,0 +1,1802 @@
+[
+  {
+    "subject": 1,
+    "method": "csp",
+    "budget": 0,
+    "accuracy": 0.4652777777777778,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.4652777777777778
+    ],
+    "confusion": [
+      [
+        30,
+        37,
+        5,
+        0
+      ],
+      [
+        0,
+        71,
+        1,
+        0
+      ],
+      [
+        0,
+        39,
+        33,
+        0
+      ],
+      [
+        22,
+        47,
+        3,
+        0
+      ]
+    ],
+    "elapsed_s": 7.532194400089793,
+    "predict_ms_per_trial": 0.03981111108765213,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 1,
+    "method": "csp",
+    "budget": 4,
+    "accuracy": 0.6111111111111112,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.6111111111111112
+    ],
+    "confusion": [
+      [
+        55,
+        4,
+        8,
+        5
+      ],
+      [
+        2,
+        49,
+        19,
+        2
+      ],
+      [
+        0,
+        2,
+        70,
+        0
+      ],
+      [
+        59,
+        8,
+        3,
+        2
+      ]
+    ],
+    "elapsed_s": 3.3722033000085503,
+    "predict_ms_per_trial": 0.04236527780045031,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 1,
+    "method": "csp",
+    "budget": 8,
+    "accuracy": 0.6145833333333334,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.6145833333333334
+    ],
+    "confusion": [
+      [
+        57,
+        4,
+        5,
+        6
+      ],
+      [
+        2,
+        52,
+        11,
+        7
+      ],
+      [
+        0,
+        6,
+        66,
+        0
+      ],
+      [
+        59,
+        9,
+        2,
+        2
+      ]
+    ],
+    "elapsed_s": 3.3695955999428406,
+    "predict_ms_per_trial": 0.04453819443976196,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 1,
+    "method": "csp",
+    "budget": 16,
+    "accuracy": 0.5555555555555556,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.5555555555555556
+    ],
+    "confusion": [
+      [
+        49,
+        12,
+        4,
+        7
+      ],
+      [
+        0,
+        66,
+        0,
+        6
+      ],
+      [
+        0,
+        29,
+        42,
+        1
+      ],
+      [
+        54,
+        14,
+        1,
+        3
+      ]
+    ],
+    "elapsed_s": 3.241479399963282,
+    "predict_ms_per_trial": 0.04230972222608721,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 1,
+    "method": "csp",
+    "budget": 32,
+    "accuracy": 0.5555555555555556,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.5555555555555556
+    ],
+    "confusion": [
+      [
+        47,
+        13,
+        5,
+        7
+      ],
+      [
+        0,
+        65,
+        1,
+        6
+      ],
+      [
+        0,
+        26,
+        45,
+        1
+      ],
+      [
+        50,
+        17,
+        2,
+        3
+      ]
+    ],
+    "elapsed_s": 3.2787469000322744,
+    "predict_ms_per_trial": 0.03941527797400744,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 2,
+    "method": "csp",
+    "budget": 0,
+    "accuracy": 0.2569444444444444,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.2569444444444444
+    ],
+    "confusion": [
+      [
+        58,
+        1,
+        5,
+        8
+      ],
+      [
+        63,
+        3,
+        6,
+        0
+      ],
+      [
+        58,
+        3,
+        11,
+        0
+      ],
+      [
+        63,
+        5,
+        2,
+        2
+      ]
+    ],
+    "elapsed_s": 3.293182300054468,
+    "predict_ms_per_trial": 0.03942187524646417,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 2,
+    "method": "csp",
+    "budget": 4,
+    "accuracy": 0.3645833333333333,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3645833333333333
+    ],
+    "confusion": [
+      [
+        5,
+        6,
+        19,
+        42
+      ],
+      [
+        9,
+        4,
+        38,
+        21
+      ],
+      [
+        8,
+        1,
+        53,
+        10
+      ],
+      [
+        1,
+        7,
+        21,
+        43
+      ]
+    ],
+    "elapsed_s": 3.347103000036441,
+    "predict_ms_per_trial": 0.041312847315566614,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 2,
+    "method": "csp",
+    "budget": 8,
+    "accuracy": 0.3645833333333333,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3645833333333333
+    ],
+    "confusion": [
+      [
+        4,
+        2,
+        26,
+        40
+      ],
+      [
+        5,
+        2,
+        45,
+        20
+      ],
+      [
+        5,
+        1,
+        58,
+        8
+      ],
+      [
+        0,
+        4,
+        27,
+        41
+      ]
+    ],
+    "elapsed_s": 3.2749647999880835,
+    "predict_ms_per_trial": 0.05114618033985607,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 2,
+    "method": "csp",
+    "budget": 16,
+    "accuracy": 0.3680555555555556,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3680555555555556
+    ],
+    "confusion": [
+      [
+        6,
+        3,
+        20,
+        43
+      ],
+      [
+        11,
+        2,
+        38,
+        21
+      ],
+      [
+        9,
+        1,
+        54,
+        8
+      ],
+      [
+        2,
+        4,
+        22,
+        44
+      ]
+    ],
+    "elapsed_s": 3.225769199896604,
+    "predict_ms_per_trial": 0.043703819553936936,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 2,
+    "method": "csp",
+    "budget": 32,
+    "accuracy": 0.3645833333333333,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3645833333333333
+    ],
+    "confusion": [
+      [
+        9,
+        3,
+        21,
+        39
+      ],
+      [
+        14,
+        4,
+        37,
+        17
+      ],
+      [
+        9,
+        2,
+        53,
+        8
+      ],
+      [
+        5,
+        6,
+        22,
+        39
+      ]
+    ],
+    "elapsed_s": 3.290137799922377,
+    "predict_ms_per_trial": 0.04058993080333392,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 3,
+    "method": "csp",
+    "budget": 0,
+    "accuracy": 0.5208333333333334,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.5208333333333334
+    ],
+    "confusion": [
+      [
+        4,
+        38,
+        2,
+        28
+      ],
+      [
+        0,
+        68,
+        0,
+        4
+      ],
+      [
+        0,
+        7,
+        28,
+        37
+      ],
+      [
+        1,
+        20,
+        1,
+        50
+      ]
+    ],
+    "elapsed_s": 3.256366000045091,
+    "predict_ms_per_trial": 0.04146388891967945,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 3,
+    "method": "csp",
+    "budget": 4,
+    "accuracy": 0.3680555555555556,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3680555555555556
+    ],
+    "confusion": [
+      [
+        3,
+        1,
+        53,
+        15
+      ],
+      [
+        5,
+        13,
+        22,
+        32
+      ],
+      [
+        0,
+        0,
+        61,
+        11
+      ],
+      [
+        1,
+        1,
+        41,
+        29
+      ]
+    ],
+    "elapsed_s": 3.228199099889025,
+    "predict_ms_per_trial": 0.0414135417183085,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 3,
+    "method": "csp",
+    "budget": 8,
+    "accuracy": 0.4444444444444444,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.4444444444444444
+    ],
+    "confusion": [
+      [
+        9,
+        0,
+        33,
+        30
+      ],
+      [
+        3,
+        20,
+        8,
+        41
+      ],
+      [
+        0,
+        0,
+        57,
+        15
+      ],
+      [
+        3,
+        2,
+        25,
+        42
+      ]
+    ],
+    "elapsed_s": 3.2140200999565423,
+    "predict_ms_per_trial": 0.04291006957323083,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 3,
+    "method": "csp",
+    "budget": 16,
+    "accuracy": 0.4270833333333333,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.4270833333333333
+    ],
+    "confusion": [
+      [
+        5,
+        0,
+        52,
+        15
+      ],
+      [
+        2,
+        21,
+        20,
+        29
+      ],
+      [
+        0,
+        0,
+        65,
+        7
+      ],
+      [
+        1,
+        2,
+        37,
+        32
+      ]
+    ],
+    "elapsed_s": 3.266884300042875,
+    "predict_ms_per_trial": 0.044260763792812616,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 3,
+    "method": "csp",
+    "budget": 32,
+    "accuracy": 0.4131944444444444,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.4131944444444444
+    ],
+    "confusion": [
+      [
+        3,
+        0,
+        51,
+        18
+      ],
+      [
+        0,
+        17,
+        19,
+        36
+      ],
+      [
+        0,
+        0,
+        65,
+        7
+      ],
+      [
+        0,
+        2,
+        36,
+        34
+      ]
+    ],
+    "elapsed_s": 3.2391860000789165,
+    "predict_ms_per_trial": 0.04116770853417822,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 4,
+    "method": "csp",
+    "budget": 0,
+    "accuracy": 0.3715277777777778,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3715277777777778
+    ],
+    "confusion": [
+      [
+        0,
+        56,
+        13,
+        3
+      ],
+      [
+        1,
+        49,
+        22,
+        0
+      ],
+      [
+        0,
+        20,
+        52,
+        0
+      ],
+      [
+        1,
+        24,
+        41,
+        6
+      ]
+    ],
+    "elapsed_s": 3.3046138000208884,
+    "predict_ms_per_trial": 0.042894444454254374,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 4,
+    "method": "csp",
+    "budget": 4,
+    "accuracy": 0.3715277777777778,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3715277777777778
+    ],
+    "confusion": [
+      [
+        2,
+        15,
+        3,
+        52
+      ],
+      [
+        32,
+        28,
+        8,
+        4
+      ],
+      [
+        17,
+        3,
+        36,
+        16
+      ],
+      [
+        4,
+        4,
+        23,
+        41
+      ]
+    ],
+    "elapsed_s": 3.3939418999943882,
+    "predict_ms_per_trial": 0.044152083218149424,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 4,
+    "method": "csp",
+    "budget": 8,
+    "accuracy": 0.3576388888888889,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3576388888888889
+    ],
+    "confusion": [
+      [
+        5,
+        17,
+        2,
+        48
+      ],
+      [
+        38,
+        25,
+        6,
+        3
+      ],
+      [
+        23,
+        4,
+        34,
+        11
+      ],
+      [
+        6,
+        5,
+        22,
+        39
+      ]
+    ],
+    "elapsed_s": 3.275000700028613,
+    "predict_ms_per_trial": 0.04482048583061745,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 4,
+    "method": "csp",
+    "budget": 16,
+    "accuracy": 0.3784722222222222,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3784722222222222
+    ],
+    "confusion": [
+      [
+        3,
+        19,
+        2,
+        48
+      ],
+      [
+        31,
+        31,
+        7,
+        3
+      ],
+      [
+        18,
+        6,
+        34,
+        14
+      ],
+      [
+        6,
+        7,
+        18,
+        41
+      ]
+    ],
+    "elapsed_s": 3.504482400021516,
+    "predict_ms_per_trial": 0.04491215279105947,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 4,
+    "method": "csp",
+    "budget": 32,
+    "accuracy": 0.3819444444444444,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3819444444444444
+    ],
+    "confusion": [
+      [
+        5,
+        20,
+        4,
+        43
+      ],
+      [
+        32,
+        28,
+        9,
+        3
+      ],
+      [
+        19,
+        3,
+        40,
+        10
+      ],
+      [
+        6,
+        7,
+        22,
+        37
+      ]
+    ],
+    "elapsed_s": 3.5848406000295654,
+    "predict_ms_per_trial": 0.04413402752510996,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 5,
+    "method": "csp",
+    "budget": 0,
+    "accuracy": 0.2881944444444444,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.2881944444444444
+    ],
+    "confusion": [
+      [
+        18,
+        24,
+        30,
+        0
+      ],
+      [
+        13,
+        31,
+        28,
+        0
+      ],
+      [
+        19,
+        19,
+        34,
+        0
+      ],
+      [
+        11,
+        28,
+        33,
+        0
+      ]
+    ],
+    "elapsed_s": 3.7856127000413835,
+    "predict_ms_per_trial": 0.06415034739701594,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 5,
+    "method": "csp",
+    "budget": 4,
+    "accuracy": 0.25,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.25
+    ],
+    "confusion": [
+      [
+        1,
+        1,
+        5,
+        65
+      ],
+      [
+        0,
+        6,
+        9,
+        57
+      ],
+      [
+        0,
+        3,
+        14,
+        55
+      ],
+      [
+        2,
+        4,
+        15,
+        51
+      ]
+    ],
+    "elapsed_s": 3.4936999999918044,
+    "predict_ms_per_trial": 0.046986805601692244,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 5,
+    "method": "csp",
+    "budget": 8,
+    "accuracy": 0.2708333333333333,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.2708333333333333
+    ],
+    "confusion": [
+      [
+        1,
+        1,
+        11,
+        59
+      ],
+      [
+        0,
+        4,
+        13,
+        55
+      ],
+      [
+        0,
+        0,
+        28,
+        44
+      ],
+      [
+        2,
+        3,
+        22,
+        45
+      ]
+    ],
+    "elapsed_s": 3.272116299951449,
+    "predict_ms_per_trial": 0.04232465249111152,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 5,
+    "method": "csp",
+    "budget": 16,
+    "accuracy": 0.2604166666666667,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.2604166666666667
+    ],
+    "confusion": [
+      [
+        1,
+        1,
+        9,
+        61
+      ],
+      [
+        0,
+        5,
+        12,
+        55
+      ],
+      [
+        0,
+        0,
+        22,
+        50
+      ],
+      [
+        2,
+        4,
+        19,
+        47
+      ]
+    ],
+    "elapsed_s": 3.400677799945697,
+    "predict_ms_per_trial": 0.04084791645355937,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 5,
+    "method": "csp",
+    "budget": 32,
+    "accuracy": 0.2673611111111111,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.2673611111111111
+    ],
+    "confusion": [
+      [
+        1,
+        1,
+        11,
+        59
+      ],
+      [
+        1,
+        4,
+        15,
+        52
+      ],
+      [
+        0,
+        0,
+        28,
+        44
+      ],
+      [
+        4,
+        3,
+        21,
+        44
+      ]
+    ],
+    "elapsed_s": 3.430417599971406,
+    "predict_ms_per_trial": 0.04977187482937653,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 6,
+    "method": "csp",
+    "budget": 0,
+    "accuracy": 0.2569444444444444,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.2569444444444444
+    ],
+    "confusion": [
+      [
+        27,
+        0,
+        6,
+        39
+      ],
+      [
+        25,
+        0,
+        15,
+        32
+      ],
+      [
+        18,
+        0,
+        24,
+        30
+      ],
+      [
+        31,
+        0,
+        18,
+        23
+      ]
+    ],
+    "elapsed_s": 3.360338999889791,
+    "predict_ms_per_trial": 0.040847222408046946,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 6,
+    "method": "csp",
+    "budget": 4,
+    "accuracy": 0.3125,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3125
+    ],
+    "confusion": [
+      [
+        5,
+        18,
+        0,
+        49
+      ],
+      [
+        8,
+        28,
+        4,
+        32
+      ],
+      [
+        5,
+        15,
+        9,
+        43
+      ],
+      [
+        9,
+        14,
+        1,
+        48
+      ]
+    ],
+    "elapsed_s": 3.487027099938132,
+    "predict_ms_per_trial": 0.04281631966781182,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 6,
+    "method": "csp",
+    "budget": 8,
+    "accuracy": 0.3506944444444444,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3506944444444444
+    ],
+    "confusion": [
+      [
+        2,
+        12,
+        2,
+        56
+      ],
+      [
+        5,
+        26,
+        9,
+        32
+      ],
+      [
+        2,
+        6,
+        20,
+        44
+      ],
+      [
+        4,
+        6,
+        9,
+        53
+      ]
+    ],
+    "elapsed_s": 3.245874800020829,
+    "predict_ms_per_trial": 0.04322847235016525,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 6,
+    "method": "csp",
+    "budget": 16,
+    "accuracy": 0.3263888888888889,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3263888888888889
+    ],
+    "confusion": [
+      [
+        4,
+        19,
+        9,
+        40
+      ],
+      [
+        11,
+        26,
+        17,
+        18
+      ],
+      [
+        3,
+        12,
+        35,
+        22
+      ],
+      [
+        7,
+        12,
+        24,
+        29
+      ]
+    ],
+    "elapsed_s": 3.3795549999922514,
+    "predict_ms_per_trial": 0.04506423606977074,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 6,
+    "method": "csp",
+    "budget": 32,
+    "accuracy": 0.3229166666666667,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3229166666666667
+    ],
+    "confusion": [
+      [
+        6,
+        15,
+        12,
+        39
+      ],
+      [
+        11,
+        21,
+        24,
+        16
+      ],
+      [
+        3,
+        9,
+        40,
+        20
+      ],
+      [
+        6,
+        10,
+        30,
+        26
+      ]
+    ],
+    "elapsed_s": 3.3232051000231877,
+    "predict_ms_per_trial": 0.04034791668851136,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 7,
+    "method": "csp",
+    "budget": 0,
+    "accuracy": 0.4895833333333333,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.4895833333333333
+    ],
+    "confusion": [
+      [
+        10,
+        16,
+        37,
+        9
+      ],
+      [
+        1,
+        48,
+        19,
+        4
+      ],
+      [
+        3,
+        21,
+        43,
+        5
+      ],
+      [
+        0,
+        20,
+        12,
+        40
+      ]
+    ],
+    "elapsed_s": 3.2963919999310747,
+    "predict_ms_per_trial": 0.04025902793121835,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 7,
+    "method": "csp",
+    "budget": 4,
+    "accuracy": 0.3888888888888889,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3888888888888889
+    ],
+    "confusion": [
+      [
+        10,
+        0,
+        41,
+        21
+      ],
+      [
+        24,
+        1,
+        19,
+        28
+      ],
+      [
+        14,
+        0,
+        44,
+        14
+      ],
+      [
+        3,
+        0,
+        12,
+        57
+      ]
+    ],
+    "elapsed_s": 3.375572800054215,
+    "predict_ms_per_trial": 0.039983333004379853,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 7,
+    "method": "csp",
+    "budget": 8,
+    "accuracy": 0.4166666666666667,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.4166666666666667
+    ],
+    "confusion": [
+      [
+        20,
+        0,
+        26,
+        26
+      ],
+      [
+        31,
+        4,
+        8,
+        29
+      ],
+      [
+        21,
+        0,
+        38,
+        13
+      ],
+      [
+        8,
+        0,
+        6,
+        58
+      ]
+    ],
+    "elapsed_s": 3.3671542999800295,
+    "predict_ms_per_trial": 0.04266770823354212,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 7,
+    "method": "csp",
+    "budget": 16,
+    "accuracy": 0.4270833333333333,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.4270833333333333
+    ],
+    "confusion": [
+      [
+        19,
+        0,
+        25,
+        28
+      ],
+      [
+        23,
+        5,
+        9,
+        35
+      ],
+      [
+        18,
+        0,
+        39,
+        15
+      ],
+      [
+        6,
+        0,
+        6,
+        60
+      ]
+    ],
+    "elapsed_s": 3.465637799934484,
+    "predict_ms_per_trial": 0.04265138906905324,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 7,
+    "method": "csp",
+    "budget": 32,
+    "accuracy": 0.4236111111111111,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.4236111111111111
+    ],
+    "confusion": [
+      [
+        21,
+        0,
+        24,
+        27
+      ],
+      [
+        28,
+        7,
+        8,
+        29
+      ],
+      [
+        21,
+        0,
+        36,
+        15
+      ],
+      [
+        8,
+        0,
+        6,
+        58
+      ]
+    ],
+    "elapsed_s": 3.3811173000140116,
+    "predict_ms_per_trial": 0.042657291487557814,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 8,
+    "method": "csp",
+    "budget": 0,
+    "accuracy": 0.5625,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.5625
+    ],
+    "confusion": [
+      [
+        18,
+        0,
+        17,
+        37
+      ],
+      [
+        36,
+        22,
+        0,
+        14
+      ],
+      [
+        2,
+        0,
+        63,
+        7
+      ],
+      [
+        3,
+        0,
+        10,
+        59
+      ]
+    ],
+    "elapsed_s": 3.3754958999343216,
+    "predict_ms_per_trial": 0.04154166688547573,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 8,
+    "method": "csp",
+    "budget": 4,
+    "accuracy": 0.5520833333333334,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.5520833333333334
+    ],
+    "confusion": [
+      [
+        29,
+        26,
+        9,
+        8
+      ],
+      [
+        15,
+        54,
+        1,
+        2
+      ],
+      [
+        23,
+        4,
+        36,
+        9
+      ],
+      [
+        16,
+        2,
+        14,
+        40
+      ]
+    ],
+    "elapsed_s": 3.3999877999303862,
+    "predict_ms_per_trial": 0.04115277786493405,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 8,
+    "method": "csp",
+    "budget": 8,
+    "accuracy": 0.5555555555555556,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.5555555555555556
+    ],
+    "confusion": [
+      [
+        29,
+        31,
+        5,
+        7
+      ],
+      [
+        12,
+        58,
+        1,
+        1
+      ],
+      [
+        25,
+        6,
+        33,
+        8
+      ],
+      [
+        18,
+        5,
+        9,
+        40
+      ]
+    ],
+    "elapsed_s": 3.221518899896182,
+    "predict_ms_per_trial": 0.04254236086530404,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 8,
+    "method": "csp",
+    "budget": 16,
+    "accuracy": 0.5451388888888888,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.5451388888888888
+    ],
+    "confusion": [
+      [
+        29,
+        32,
+        9,
+        2
+      ],
+      [
+        12,
+        58,
+        2,
+        0
+      ],
+      [
+        20,
+        6,
+        40,
+        6
+      ],
+      [
+        19,
+        7,
+        16,
+        30
+      ]
+    ],
+    "elapsed_s": 3.359659399953671,
+    "predict_ms_per_trial": 0.04612951387470174,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 8,
+    "method": "csp",
+    "budget": 32,
+    "accuracy": 0.5277777777777778,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.5277777777777778
+    ],
+    "confusion": [
+      [
+        30,
+        35,
+        3,
+        4
+      ],
+      [
+        10,
+        61,
+        1,
+        0
+      ],
+      [
+        26,
+        10,
+        32,
+        4
+      ],
+      [
+        25,
+        11,
+        7,
+        29
+      ]
+    ],
+    "elapsed_s": 3.720084899920039,
+    "predict_ms_per_trial": 0.04413263862564539,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 9,
+    "method": "csp",
+    "budget": 0,
+    "accuracy": 0.3888888888888889,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3888888888888889
+    ],
+    "confusion": [
+      [
+        9,
+        4,
+        3,
+        56
+      ],
+      [
+        10,
+        24,
+        10,
+        28
+      ],
+      [
+        5,
+        3,
+        9,
+        55
+      ],
+      [
+        2,
+        0,
+        0,
+        70
+      ]
+    ],
+    "elapsed_s": 3.4224371999735013,
+    "predict_ms_per_trial": 0.040340972191188484,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 9,
+    "method": "csp",
+    "budget": 4,
+    "accuracy": 0.3090277777777778,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3090277777777778
+    ],
+    "confusion": [
+      [
+        14,
+        48,
+        6,
+        4
+      ],
+      [
+        4,
+        52,
+        16,
+        0
+      ],
+      [
+        15,
+        25,
+        14,
+        18
+      ],
+      [
+        43,
+        20,
+        0,
+        9
+      ]
+    ],
+    "elapsed_s": 3.5227759999688715,
+    "predict_ms_per_trial": 0.037381944518225886,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 9,
+    "method": "csp",
+    "budget": 8,
+    "accuracy": 0.375,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.375
+    ],
+    "confusion": [
+      [
+        17,
+        37,
+        12,
+        6
+      ],
+      [
+        1,
+        36,
+        34,
+        1
+      ],
+      [
+        2,
+        23,
+        22,
+        25
+      ],
+      [
+        22,
+        16,
+        1,
+        33
+      ]
+    ],
+    "elapsed_s": 3.3957817000336945,
+    "predict_ms_per_trial": 0.03896527778124437,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 9,
+    "method": "csp",
+    "budget": 16,
+    "accuracy": 0.3229166666666667,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3229166666666667
+    ],
+    "confusion": [
+      [
+        12,
+        46,
+        11,
+        3
+      ],
+      [
+        1,
+        41,
+        30,
+        0
+      ],
+      [
+        7,
+        26,
+        18,
+        21
+      ],
+      [
+        29,
+        21,
+        0,
+        22
+      ]
+    ],
+    "elapsed_s": 3.641507299966179,
+    "predict_ms_per_trial": 0.046624652491623744,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  },
+  {
+    "subject": 9,
+    "method": "csp",
+    "budget": 32,
+    "accuracy": 0.3298611111111111,
+    "n_test": 288,
+    "seed_accuracy": [
+      0.3298611111111111
+    ],
+    "confusion": [
+      [
+        14,
+        45,
+        10,
+        3
+      ],
+      [
+        1,
+        41,
+        30,
+        0
+      ],
+      [
+        8,
+        26,
+        18,
+        20
+      ],
+      [
+        31,
+        19,
+        0,
+        22
+      ]
+    ],
+    "elapsed_s": 3.4790894999168813,
+    "predict_ms_per_trial": 0.04312847239715564,
+    "model_seeds": [],
+    "early_stop_epochs": []
+  }
+]
