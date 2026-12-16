@@ -1,0 +1,11 @@
+{
+  "unit": "subject",
+  "subjects": 9,
+  "budget": 32,
+  "difference_stable_minus_keyboard": -49.082198327359635,
+  "bootstrap_95_percent_ci": [
+    -97.90418160095584,
+    -0.7806451612902947
+  ],
+  "caveat": "exploratory bootstrap with nine participants; class-conditional simulated episodes"
+}

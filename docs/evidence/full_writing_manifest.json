@@ -1,0 +1,11 @@
+{
+  "method": "eegnet_adapt",
+  "policy_selection": "source-validation EEG + writing DEV only, per outer subject and calibration budget",
+  "simulation": "class-conditional bootstrap, oracle immediate error detection; off-reference prefixes use keyboard",
+  "checkpoint_sha256": "96f0ef8fc534bc1f5aaba0d8c43c3b08cfe9ea931971665b28f509d9eeabe5aa",
+  "tokenizer_sha256": "2b79e012171ce66204aea5d19b858ad6ce7d4e2e0b93f0d158e95c019458d3c4",
+  "candidate_method": "whole-word context + partial-word lexicon reranking",
+  "input_sha256": "b9cfeb51eac453614a3b26a5a552d10d870423627a581da29fa72a9afc08f798",
+  "rng": "xorshift32, independent deterministic stream per intended class; paired modes",
+  "uncertainty_unit": "subject; episodes and resampled trials are not independent participants"
+}
