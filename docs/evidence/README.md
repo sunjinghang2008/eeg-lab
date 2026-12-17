@@ -1,3 +1,5 @@
+最新全规模结果见 [FULL_RESULTS.md](FULL_RESULTS.md)。下方保留早期试跑记录。
+
 # 本次真实运行证据
 
 日期：2026-12-14；BCI Competition IV 2a 已有本机预处理数据。结果来自新代码实际执行，不是 README 旧表的转录。

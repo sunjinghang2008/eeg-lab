@@ -1,0 +1,162 @@
+[
+  {
+    "mode": "keyboard",
+    "budget": 0,
+    "episodes": 4185,
+    "completed": 0,
+    "completion_rate": 0,
+    "mean_attempts_including_capped_failures": 2000
+  },
+  {
+    "mode": "keyboard",
+    "budget": 4,
+    "episodes": 4185,
+    "completed": 394,
+    "completion_rate": 0.0941457586618877,
+    "mean_attempts_including_capped_failures": 1903.6229390681003
+  },
+  {
+    "mode": "keyboard",
+    "budget": 8,
+    "episodes": 4185,
+    "completed": 627,
+    "completion_rate": 0.14982078853046596,
+    "mean_attempts_including_capped_failures": 1842.437037037037
+  },
+  {
+    "mode": "keyboard",
+    "budget": 16,
+    "episodes": 4185,
+    "completed": 792,
+    "completion_rate": 0.18924731182795698,
+    "mean_attempts_including_capped_failures": 1765.8408602150537
+  },
+  {
+    "mode": "keyboard",
+    "budget": 32,
+    "episodes": 4185,
+    "completed": 922,
+    "completion_rate": 0.22031063321385902,
+    "mean_attempts_including_capped_failures": 1749.8231780167264
+  },
+  {
+    "mode": "legacy_sampler",
+    "budget": 0,
+    "episodes": 4185,
+    "completed": 0,
+    "completion_rate": 0,
+    "mean_attempts_including_capped_failures": 2000
+  },
+  {
+    "mode": "legacy_sampler",
+    "budget": 4,
+    "episodes": 4185,
+    "completed": 629,
+    "completion_rate": 0.15029868578255676,
+    "mean_attempts_including_capped_failures": 1831.9837514934288
+  },
+  {
+    "mode": "legacy_sampler",
+    "budget": 8,
+    "episodes": 4185,
+    "completed": 764,
+    "completion_rate": 0.1825567502986858,
+    "mean_attempts_including_capped_failures": 1766.868578255675
+  },
+  {
+    "mode": "legacy_sampler",
+    "budget": 16,
+    "episodes": 4185,
+    "completed": 959,
+    "completion_rate": 0.22915173237753883,
+    "mean_attempts_including_capped_failures": 1708.6575866188768
+  },
+  {
+    "mode": "legacy_sampler",
+    "budget": 32,
+    "episodes": 4185,
+    "completed": 965,
+    "completion_rate": 0.23058542413381122,
+    "mean_attempts_including_capped_failures": 1696.4482676224611
+  },
+  {
+    "mode": "reranked_insert",
+    "budget": 0,
+    "episodes": 4185,
+    "completed": 0,
+    "completion_rate": 0,
+    "mean_attempts_including_capped_failures": 2000
+  },
+  {
+    "mode": "reranked_insert",
+    "budget": 4,
+    "episodes": 4185,
+    "completed": 418,
+    "completion_rate": 0.0998805256869773,
+    "mean_attempts_including_capped_failures": 1883.284109916368
+  },
+  {
+    "mode": "reranked_insert",
+    "budget": 8,
+    "episodes": 4185,
+    "completed": 739,
+    "completion_rate": 0.17658303464755076,
+    "mean_attempts_including_capped_failures": 1793.6432497013143
+  },
+  {
+    "mode": "reranked_insert",
+    "budget": 16,
+    "episodes": 4185,
+    "completed": 891,
+    "completion_rate": 0.2129032258064516,
+    "mean_attempts_including_capped_failures": 1727.1911589008364
+  },
+  {
+    "mode": "reranked_insert",
+    "budget": 32,
+    "episodes": 4185,
+    "completed": 909,
+    "completion_rate": 0.2172043010752688,
+    "mean_attempts_including_capped_failures": 1723.5464755077658
+  },
+  {
+    "mode": "stable_reranked",
+    "budget": 0,
+    "episodes": 4185,
+    "completed": 0,
+    "completion_rate": 0,
+    "mean_attempts_including_capped_failures": 2000
+  },
+  {
+    "mode": "stable_reranked",
+    "budget": 4,
+    "episodes": 4185,
+    "completed": 471,
+    "completion_rate": 0.11254480286738351,
+    "mean_attempts_including_capped_failures": 1877.036798088411
+  },
+  {
+    "mode": "stable_reranked",
+    "budget": 8,
+    "episodes": 4185,
+    "completed": 748,
+    "completion_rate": 0.17873357228195938,
+    "mean_attempts_including_capped_failures": 1788.2076463560334
+  },
+  {
+    "mode": "stable_reranked",
+    "budget": 16,
+    "episodes": 4185,
+    "completed": 925,
+    "completion_rate": 0.22102747909199522,
+    "mean_attempts_including_capped_failures": 1722.2126642771805
+  },
+  {
+    "mode": "stable_reranked",
+    "budget": 32,
+    "episodes": 4185,
+    "completed": 927,
+    "completion_rate": 0.221505376344086,
+    "mean_attempts_including_capped_failures": 1700.740979689367
+  }
+]
