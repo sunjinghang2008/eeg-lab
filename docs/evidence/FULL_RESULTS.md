@@ -46,3 +46,7 @@
 [EEG PR #2](https://github.com/sunjinghang2008/eeg-lab/pull/2) · [GPT PR #2](https://github.com/sunjinghang2008/gpt-lab/pull/2)
 
 数据来源为格拉茨工业大学发布的 [BNCI Horizon 001-2014 / BCI Competition IV 2a](https://bnci-horizon-2020.eu/database/data-sets)（[CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/)）和 Eldan、Li 发布的 [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories)（[CDLA-Sharing 1.0](https://cdla.dev/sharing-1-0/)）。
+
+## 本地复跑
+
+[2026-12-20 全量复跑与前轮对比](REPLICATION_2026-12-20.md)
