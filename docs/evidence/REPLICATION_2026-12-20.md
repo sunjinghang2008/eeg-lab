@@ -25,3 +25,5 @@
 本轮独立菜单相对同轮键盘完成率 +3.3 个百分点，平均尝试 -3.3%。均值包括达到上限的失败。相同数据和种子的复跑不能作为独立受试者验证，写作仍为离线理想用户模拟。下一阶段优先考察重复证据解码和低成本纠错对完成率的作用。
 
 [前轮完整报告](FULL_RESULTS.md) · [GPT 复跑结果](https://github.com/sunjinghang2008/gpt-lab/blob/main/docs/evidence/REPLICATION_2026-12-20.md)
+
+[第三轮写作专项实验结果](WRITING_ROUND_3.md)
